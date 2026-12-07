@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a2a">
+  <title>Everyday Calculator</title>
+  <link rel="icon" href="calculator-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="calculator.css">
+  <script src="calculator.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#calculator" aria-label="Everyday Calculator home">
+        <img src="calculator-mark.svg" alt="" width="46" height="46">
+        <span>everyday<span class="brand-light">.calc</span></span>
+      </a>
+      <span class="topbar-note"><span class="status-dot"></span> Ready when you are</span>
+    </header>
+
+    <section class="workspace" id="calculator" aria-labelledby="page-title">
+      <div class="intro">
+        <p class="eyebrow">A little clarity, one number at a time</p>
+        <h1 id="page-title">Simple math.<br><span>Clear mind.</span></h1>
+        <p class="intro-copy">A calm space for the everyday calculations. Tap a key or use your keyboard.</p>
+        <div class="feature-list" aria-label="Calculator features">
+          <span><span class="feature-check">✓</span> Four basic operations</span>
+          <span><span class="feature-check">✓</span> Keyboard friendly</span>
+          <span><span class="feature-check">✓</span> Works on any screen</span>
+        </div>
+        <div class="math-art" aria-hidden="true">
+          <div class="math-orbit orbit-one"></div>
+          <div class="math-orbit orbit-two"></div>
+          <span class="float-symbol symbol-plus">+</span>
+          <span class="float-symbol symbol-equals">=</span>
+          <span class="float-symbol symbol-dot">·</span>
+          <div class="art-caption">make room for<br><strong>good ideas</strong></div>
+        </div>
+      </div>
+
+      <div class="calculator-card" aria-label="Calculator">
+        <div class="card-heading">
+          <div>
+            <p class="card-kicker">BASIC CALCULATOR</p>
+            <h2>Your numbers</h2>
+          </div>
+          <span class="card-mark" aria-hidden="true">÷</span>
+        </div>
+
+        <div class="display" aria-live="polite" aria-atomic="true">
+          <div class="display-expression" id="expression" aria-label="Expression">&nbsp;</div>
+          <output class="display-value" id="display" aria-label="Display">0</output>
+        </div>
+
+        <div class="keypad" role="group" aria-label="Calculator keys">
+          <button class="key key-utility" type="button" data-action="clear" aria-label="Clear all">AC</button>
+          <button class="key key-utility" type="button" data-action="sign" aria-label="Change sign">+/−</button>
+          <button class="key key-utility" type="button" data-action="percent" aria-label="Percent">%</button>
+          <button class="key key-operator" type="button" data-operator="/" aria-label="Divide">÷</button>
+
+          <button class="key" type="button" data-number="7">7</button>
+          <button class="key" type="button" data-number="8">8</button>
+          <button class="key" type="button" data-number="9">9</button>
+          <button class="key key-operator" type="button" data-operator="*" aria-label="Multiply">×</button>
+
+          <button class="key" type="button" data-number="4">4</button>
+          <button class="key" type="button" data-number="5">5</button>
+          <button class="key" type="button" data-number="6">6</button>
+          <button class="key key-operator" type="button" data-operator="-" aria-label="Subtract">−</button>
+
+          <button class="key" type="button" data-number="1">1</button>
+          <button class="key" type="button" data-number="2">2</button>
+          <button class="key" type="button" data-number="3">3</button>
+          <button class="key key-operator" type="button" data-operator="+" aria-label="Add">+</button>
+
+          <button class="key key-zero" type="button" data-number="0">0</button>
+          <button class="key" type="button" data-action="decimal" aria-label="Decimal point">.</button>
+          <button class="key key-equals" type="button" data-action="equals" aria-label="Equals">=</button>
+        </div>
+        <p class="keyboard-hint">Tip: press <kbd>Enter</kbd> for equals and <kbd>Esc</kbd> to clear</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Made for everyday math</span>
+      <span class="footer-separator" aria-hidden="true">✦</span>
+      <span>Take it one step at a time</span>
+    </footer>
+  </main>
+</body>
+</html>
